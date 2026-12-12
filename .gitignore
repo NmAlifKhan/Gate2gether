@@ -1,0 +1,9 @@
+﻿node_modules/
+.env
+.env.local
+config/*.local.json
+data/*.db
+data/*.sqlite
+dist/
+*.exe
+*.log

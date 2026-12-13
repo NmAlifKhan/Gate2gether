@@ -1,0 +1,19 @@
+{
+  "server": {
+    "host": "127.0.0.1",
+    "port": 31416
+  },
+  "defaults": {
+    "maxInputTokens": 128000,
+    "maxOutputTokens": 8192,
+    "contextLength": 128000
+  },
+  "virtualModels": [
+    {
+      "id": "smart-auto-combo",
+      "owned_by": "gate2gether",
+      "category": "code",
+      "description": "Smart intent, latency & quota-aware auto router"
+    }
+  ]
+}
